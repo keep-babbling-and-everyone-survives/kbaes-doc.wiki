@@ -2,9 +2,13 @@
 
 Bienvenue dans le wiki KBAES
 
-## Description du projet
+## Le Projet
 
 KBAES est un jeu collaboratif de désamorçage de bombe. Deux équipes communiquent autour d'un livret et d'un objet explosif. Les deux parties sont synchronisée via une interface web, qui permet de gérer les règles, lancer des parties, et suivre leur avancement.
+
+## Architecture
+
+![Global architecture](https://github.com/keep-babbling-and-everyone-survives/kbaes-doc/blob/master/res/Archi.png)
 
 ## Stack technique
 
