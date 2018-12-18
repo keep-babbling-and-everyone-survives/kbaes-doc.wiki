@@ -16,7 +16,8 @@ body: {
     "grant_type": "client_credentials",
     "client_id": "{{Client ID}}",
     "client_secret": "{{Client Secret}}",
-    "scope": "" }
+    "scope": "" 
+}
 ```
 
 La route renvoie un objet JSON:
