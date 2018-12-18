@@ -14,7 +14,7 @@ KBAES devra être jouable, proposer au moins 1 ou 2 modules différent, un livre
 
 ![Global architecture](https://github.com/keep-babbling-and-everyone-survives/kbaes-doc/blob/master/res/Archi.png)
 
-Le contrôle de la partie revient au site web. Les options de lancer et suivre un jeu seront proposées. L'API propose des routes de contrôle pour les features du site web, et une interface de service à laquelle le Raspberry se connecte. L'interface de service permet de demander le lancement de modules, de conrtoller le déroulemen de la partie sur l'objet connecté (attente de réponses, timers).
+Le contrôle de la partie revient au site web. Les options de lancer et suivre un jeu seront proposées. L'API propose des routes de contrôle pour les features du site web, et une interface de service à laquelle le Raspberry se connecte. L'interface de service permet de demander le lancement de modules, de controller le déroulement de la partie sur l'objet connecté (attente de réponses, timers, victoire/défaite).
 
 ## Stack technique
 
