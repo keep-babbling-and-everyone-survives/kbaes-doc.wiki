@@ -32,3 +32,4 @@ Objet:
 - Raspberry Pi 3B+
 - Raspbian 9
 - Python 3
+- WebSocket (socket.io)
