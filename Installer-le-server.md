@@ -60,7 +60,7 @@ Vérifier si redis est à la bonne version (5.0.3) sur les repo de la distro
 apt-cache policy redis
 ```
 
-Si oui, `sudo apt-get install redis` et sauter l'étape suivante
+Si oui, `sudo apt-get install redis` et sauter à l'étape __Editer la configuration__
 
 ### Compilation et installation
 
@@ -77,6 +77,35 @@ cd redis-5.0.3.tar.gz
 make
 make test
 sudo make install
+```
+
+### Enregistrer le service
+
+Ouvrir ou créer `/etc/systemd/system/redis.service`
+
+```conf
+[Unit]
+Description=Redis In-Memory Data Store
+After=network.target
+
+[Service]
+User=redis
+Group=redis
+ExecStart=/usr/local/bin/redis-server /etc/redis/redis.conf
+ExecStop=/usr/local/bin/redis-cli shutdown
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+#### Créer les utilisateur, groupes et répertoires pour Redis
+
+```shell
+sudo adduser --system --group --no-create-home redis
+sudo mkdir /var/lib/redis
+sudo chown redis:redis /var/lib/redis
+sudo chmod 770 /var/lib/redis
 ```
 
 ### Editer la configuration
@@ -113,3 +142,41 @@ supervised systemd
 # Note that you must specify a directory here, not a file name.
 dir /var/lib/redis
 ```
+
+### Démarrer et tester le service Redis
+
+```shell
+sudo systemctl start redis
+sudo systemctl status redis
+```
+
+Si tout va bien, le service apparait avec *Active: active* indiqué en vert.
+
+Pour le tester, commencer par un ping
+
+```shell
+redis-cli PING
+# Affiche PONG
+```
+
+Créer ensuite une clé et vérifier sa persistance
+
+```shell
+redis-cli
+> set test "Je suis un test"
+# Affiche OK
+> get test
+# Affiche "Je suis un test"
+> exit
+sudo systemctl restart redis
+redis-cli
+> get test
+# Affiche "Je suis un test"
+```
+
+Activer le démarrage automatique du service
+
+```shell
+sudo systemctl enable redis
+```
+
