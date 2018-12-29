@@ -2,7 +2,7 @@
 
 ## LAMP, Laravel
 
-### Installer le serveur LAMP, les dépendances de laravel
+### Installer le serveur LAMP, les dépendances de laravel et autres paquets
 
 ```shell
 sudo apt-get install apache2 php7.2 php7.2-mysql php7.2-mbstring php7.2-xml mysql-server libapache2-mod-php7.2 unzip
@@ -223,3 +223,33 @@ REDIS_HOST=127.0.0.1
 REDIS_PASSWORD=null
 REDIS_PORT=6379
 ```
+
+Utiliser artisan  pour générer les clés utiles et générer les clients passport
+
+```shell
+php artisan key:
+php artisan passport:keys
+php artisan passport:client
+```
+
+## Laravel echo server
+
+Laravel est un paquet node, l'installation se fait d'après [ce tutorial (medium)](https://medium.freecodecamp.org/how-to-use-laravel-with-socket-io-e7c7565cc19d)
+
+### Installation
+
+```shell
+sudo npm i -g  laravel-echo-server
+```
+
+### Configuration
+
+dans `/var/www/html`
+
+```shell
+laravel-echo-server init
+```
+
+Utiliser _redis_ comme DB et le port _6001_, je n'ai pas encore regardé pour l'utilisation des clés, dans le doute générer une _client ID/key_.
+
+### Inscrire laravel echo server dans supervisor
