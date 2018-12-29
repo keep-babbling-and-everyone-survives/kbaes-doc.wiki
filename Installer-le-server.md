@@ -30,9 +30,20 @@ modifier le vhost par défaut `sudo vi /etc/apache2/sites-available/000-default.
 ```
 
 > *__DEV ENV uniquement__: remplacer __www-data__ dans les utilisateurs du envvars apache 2`sudo vi /etc/apache2/envvars`*
-> `export APACHE_RUN_USER=vagrant`
-> `export APACHE_RUNGROUP=vagrant`
+>     `export APACHE_RUN_USER=vagrant`
+>     `export APACHE_RUNGROUP=vagrant`
 
+Activer la réécriture d'url
+
+```shell
+sudo a2enmod rewrite
+```
+
+redémarrer le service apache
+
+```shell
+sudo systemctl restart apache2
+```
 ### Installer composer
 
 ```shell
@@ -51,6 +62,8 @@ CREATE DATABASE kbaes;
 GRANT ALL ON kbaes.* to 'kbaes'@'localhost';
 ```
 ## Redis
+
+D'après [ce tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-redis-on-ubuntu-16-04)
 
 Pour linux (ubuntu/debian)
 
@@ -180,3 +193,33 @@ Activer le démarrage automatique du service
 sudo systemctl enable redis
 ```
 
+## Node
+
+voir [installation via package manager de nodejs](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions-enterprise-linux-fedora-and-snap-packages)
+
+## Télécharger les sources et les dépendances
+
+Depuis `/var/www/html/`
+
+```shell
+git clone git@github.com:keep-babbling-and-everyone-survives/kbaes-api.git
+composer install
+npm ci
+```
+
+### Configurer API
+
+cloner le `.env.example` en un `.env`, ajouter les infos de connexion correspondant à la base Mysql et à Redis
+
+```dotenv
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=kbaes
+DB_USERNAME=kbaes
+DB_PASSWORD=000000
+
+REDIS_HOST=127.0.0.1
+REDIS_PASSWORD=null
+REDIS_PORT=6379
+```
