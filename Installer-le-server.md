@@ -63,7 +63,7 @@ GRANT ALL ON kbaes.* to 'kbaes'@'localhost';
 ```
 ## Redis
 
-D'après [ce tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-redis-on-ubuntu-16-04)
+Rédigé d'après [ce tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-redis-on-ubuntu-16-04)
 
 Pour linux (ubuntu/debian)
 
@@ -234,7 +234,7 @@ php artisan passport:client
 
 ## Laravel echo server
 
-Laravel est un paquet node, l'installation se fait d'après [ce tutorial (medium)](https://medium.freecodecamp.org/how-to-use-laravel-with-socket-io-e7c7565cc19d)
+Laravel echo server est un paquet node, la suite de l'installation est rédigée d'après [ce tutorial (medium)](https://medium.freecodecamp.org/how-to-use-laravel-with-socket-io-e7c7565cc19d)
 
 ### Installation
 
