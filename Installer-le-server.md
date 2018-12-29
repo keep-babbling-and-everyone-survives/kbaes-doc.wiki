@@ -2,7 +2,7 @@
 
 ## LAMP, Laravel
 
-### Installer le serveur LAMP, les dépendances de laravel et autres paquets
+### Installer le serveur LAMP, les dépendances de laravel
 
 ```shell
 sudo apt-get install apache2 php7.2 php7.2-mysql php7.2-mbstring php7.2-xml mysql-server libapache2-mod-php7.2 unzip
@@ -253,3 +253,45 @@ laravel-echo-server init
 Utiliser _redis_ comme DB et le port _6001_, je n'ai pas encore regardé pour l'utilisation des clés, dans le doute générer une _client ID/key_.
 
 ### Inscrire laravel echo server dans supervisor
+
+Installer supervisor
+
+```shell
+sudo apt-get install supervisor
+```
+
+Ouvrir ou créer `/etc/supervisor/conf.d/laravel-echo.conf`, le remplir comme suit
+
+```conf
+[program:laravel-echo]
+directory=/var/www/html
+process_name=%(program_name)s_%(process_num)02d
+command=laravel-echo-server start
+autostart=true
+autorestart=true
+user=vagrant
+numprocs=1
+redirect_stderr=true
+stdout_logfile=/var/www/html/storage/logs/echo.log
+```
+
+Créer le fichier de log
+
+```shell
+touch /var/www/html/storage/logs/echo/log
+```
+
+Démarrer la tâche supervisor
+
+```shell
+sudo supervisorctl stop all
+sudo supervisorctl reread
+sudo supervisorctl reload
+```
+
+Vérifier que laravel-echo tourne dans supervisor
+
+```shell
+sudo supervisorctl status
+```
+
