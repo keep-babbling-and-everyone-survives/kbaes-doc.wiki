@@ -22,6 +22,11 @@ Web Services:
 
 - LAMP
 - Laravel 5.7
+  - predis/predis ^1.1
+  - laravel/passport ^7.0
+  - laravel-echo-server 
+- Redis 5.0.3
+- laravel-echo ^1.5.2
 
 WebSite:
 
@@ -32,4 +37,5 @@ Objet:
 - Raspberry Pi 3B+
 - Raspbian 9
 - Python 3
-- WebSocket (socket.io)
+  - Tornado
+    - Tornadis
