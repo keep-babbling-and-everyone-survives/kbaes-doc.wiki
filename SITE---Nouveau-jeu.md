@@ -4,7 +4,7 @@ Que se passe-t'il quand on clique sur "nouveau jeu"
 
 ## Requêter l'API
 
-Nouveau jeu poste une requête HTTP vers l'api, route: `/api/game/start/`
+Nouveau jeu poste une requête HTTP vers l'api, route: `POST /api/game/start/`
 
 Requête:  
 
