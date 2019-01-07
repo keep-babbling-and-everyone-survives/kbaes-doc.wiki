@@ -15,7 +15,7 @@
 
 HTTP :
 
-/api/game/new
+`POST /api/game/new`
 
 ```json
 // Headers
@@ -35,14 +35,6 @@ HTTP :
 }
 ```
 
-Processus:
-
-- Recevoir demande
-- Créer `game` dans la DB
-- Envoyer demande à raspberry
-- démarrer listener de réponse du raspberry
-- envoyer réponse du endpoint
-
 Data model:
 
 Création d'un `model` game
@@ -52,6 +44,7 @@ Création d'un `model` game
 PK|*id*
 ||name
 ||status
+||channelId
 
 ### Envoyer confirmation nouveau jeu
 
