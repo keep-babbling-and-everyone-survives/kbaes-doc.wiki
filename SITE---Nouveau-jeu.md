@@ -9,8 +9,6 @@ Nouveau jeu poste une requête HTTP vers l'api, route: `POST /api/game/start/`
 Requête:  
 
 ```json
-
-
 // Headers
 {
     "Authorization": "Bearer {{token}}",
