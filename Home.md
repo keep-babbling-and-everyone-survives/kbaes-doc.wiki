@@ -26,11 +26,12 @@ Web Services:
   - laravel/passport ^7.0
   - laravel-echo-server 
 - Redis 5.0.3
-- laravel-echo ^1.5.2
+- laravel-echo-server @1.5.0
 
 WebSite:
 
 - React Redux
+- Laravel echo ^1.5.2
 
 Objet:
 
