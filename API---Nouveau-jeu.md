@@ -4,9 +4,11 @@
 
 - Recevoir une demande de nouveau jeu
 - Créer un channel de broadcast
+- Créer un jeu en DB avec un status pending
 - Envoyer l'id du channel au client SITE
 - Envoyer une demande de nouveau jeu au client RASPBERRY
 - Recevoir réponse de nouveau jeu du client RASPBERRY
+- Mettre à jour le jeu en DB
 - Envoyer un broadcast `GameCreationSuccess` au SITE
 
 ### Recevoir une demande de nouveau jeu
