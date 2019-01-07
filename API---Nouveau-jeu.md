@@ -37,18 +37,12 @@ HTTP :
 
 Data model:
 
-Création d'un `model` game
-
 ||games
 :---:|:---
 PK|*id*
 ||name
 ||status
 ||channelId
-
-### Envoyer confirmation nouveau jeu
-
-> *__notice__:En attente de formation sur websocket*
 
 ## IO Raspberry
 
