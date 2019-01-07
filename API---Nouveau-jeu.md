@@ -43,8 +43,3 @@ PK|*id*
 ||name
 ||status
 ||channelId
-
-## IO Raspberry
-
-- Envoyer demande de nouveau jeu
-- Récupérer confirmation de nouveau jeu
