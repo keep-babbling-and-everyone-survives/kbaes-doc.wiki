@@ -6,7 +6,7 @@ Que se passe-t'il quand on clique sur "nouveau jeu"
 
 Nouveau jeu poste une requête HTTP vers l'api, route: `/api/game/start/`
 
-Réponse: 
+Requête:  
 
 ```json
 
