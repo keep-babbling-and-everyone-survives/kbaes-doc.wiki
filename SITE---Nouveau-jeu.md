@@ -32,3 +32,31 @@ La création d'un nouveau jeu se solde par la création d'un channel de communic
 ## Accéder nouveau jeu
 
 Quand le jeu est créé, atteindre une page de jeu. Sur cette page, souscrire au channel dont l'id a été donnée par l'API (`game.xxxxxxxxx`).
+
+Laravel Echo est initialisé ainsi, avec comme client "Socket.io"
+
+```js
+import Echo from "laravel-echo"
+window.io = require('socket.io-client');
+
+// Have this in case you stop running your laravel echo server
+
+if (typeof io !== 'undefined') {
+  window.Echo = new Echo({
+    broadcaster: 'socket.io',
+    host: window.location.hostname + ':6001',
+  });
+}
+```
+
+Pour souscrire à un channel, procéder comme suit:
+
+```js
+Echo.private(`game.${gameId}`)
+.listen('EventName', (e) => {
+    console.log(e);
+});
+```
+
+- gameId est donné par la réponse API
+- EventName fera partie des specs de l'API (transmises au fur et à mesure qu'on décidera)
