@@ -3,7 +3,11 @@
 ## IO site
 
 - Recevoir une demande de nouveau jeu
-- Envoyer confirmation nouveau jeu
+- Créer un channel de broadcast
+- Envoyer l'id du channel au client SITE
+- Envoyer une demande de nouveau jeu au client RASPBERRY
+- Recevoir réponse de nouveau jeu du client RASPBERRY
+- Envoyer un broadcast `GameCreationSuccess` au SITE
 
 ### Recevoir une demande de nouveau jeu
 
@@ -25,8 +29,7 @@ HTTP :
 
 // Response
 {
-    "status": "ok/ko/pending",
-    "game_id": "id"
+    "channel_id": ""
 }
 ```
 
