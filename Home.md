@@ -32,6 +32,7 @@ WebSite:
 
 - React Redux
 - Laravel echo ^1.5.2
+- Socket.io client ^2.2
 
 Objet:
 
