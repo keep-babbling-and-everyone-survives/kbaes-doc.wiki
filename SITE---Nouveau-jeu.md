@@ -25,6 +25,7 @@ Requête:
     "channel_id": ""
 }
 ```
+
 La création d'un nouveau jeu se solde par la création d'un channel de communication entre l'API et le SITE. Se connecter à ce channel grâce à `laravel-echo`.
 
 ## Accéder nouveau jeu
