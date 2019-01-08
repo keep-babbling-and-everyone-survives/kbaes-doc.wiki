@@ -26,6 +26,12 @@ Requête:
 }
 ```
 
+Status :
+
+- __200__ Un jeu est en cours, voila son ID.
+- __201__ Il n'y a pas de jeu en cours, j'en ai créé un avec cette ID.
+- __409__ Il y a un conflit interne et je ne peux pas retrouver de jeu ou en créer un nouveau. Effacer les jeux et réinitialiser la board puis réessayer.
+
 La création d'un nouveau jeu se solde par la création d'un channel de communication entre l'API et le SITE. Se connecter à ce channel grâce à `laravel-echo`.
 
 ## Accéder nouveau jeu
