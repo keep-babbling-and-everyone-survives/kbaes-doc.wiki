@@ -1,6 +1,6 @@
 # Communications de base Webservices <=> apps
 
-## IO site
+## Chaine de communication
 
 - Recevoir une demande de nouveau jeu
 - Créer un channel de broadcast
@@ -43,3 +43,9 @@ PK|*id*
 ||name
 ||status
 ||channelId
+
+## Routine création d'un jeu
+
+- utiliser une board ID (Pas implémenté, utiliser 1 tout le temps)
+- Si il y a déjà un jeu `pending` ou `running` avec cette board ID, renvoyer une 200 avec l'id du jeu
+- Si il n'y a pas de jeu `pending` ou `running` avec cette board ID, créer le jeu et renvoyer une 201 avec l'id du jeu
