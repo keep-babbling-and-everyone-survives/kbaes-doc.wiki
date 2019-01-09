@@ -123,6 +123,13 @@ sudo chmod 770 /var/lib/redis
 
 ### Editer la configuration
 
+Copier le fichier de configuration de redis dans etc:
+
+```shell
+sudo mkdir /etc/redis
+sudo cp redis.conf /etc/redis/
+```
+
 Ouvrir `/etc/redis/redis.conf`
 
 > *__note__: Si le fichier n'est pas présent le copier depuis le dossier des sources de redis*
