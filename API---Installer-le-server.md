@@ -291,7 +291,7 @@ stdout_logfile=/var/www/html/storage/logs/echo.log
 Créer le fichier de log
 
 ```shell
-touch /var/www/html/storage/logs/echo/log
+touch /var/www/html/storage/logs/echo.log
 ```
 
 Démarrer la tâche supervisor
