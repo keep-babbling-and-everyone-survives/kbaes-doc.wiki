@@ -57,7 +57,7 @@ rm composer-setup.php
 créer un utilisateur et une DB
 
 ```mysql
-CREATE USER 'kbaes'@'localhost' IDENTFIED BY '000000';
+CREATE USER 'kbaes'@'localhost' IDENTIFIED BY '000000';
 CREATE DATABASE kbaes;
 GRANT ALL ON kbaes.* to 'kbaes'@'localhost';
 ```
@@ -86,7 +86,7 @@ sudo apt-get install build-essential tcl
 ```shell
 wget http://download.redis.io/releases/redis-5.0.3.tar.gz
 tar xvf redis-5.0.3.tar.gz
-cd redis-5.0.3.tar.gz
+cd redis-5.0.3
 make
 make test
 sudo make install
