@@ -1,4 +1,21 @@
-# Installation du server KBAES
+- [LAMP, Laravel](#lamp-laravel)
+  - [Installer le serveur LAMP, les dépendances de laravel](#installer-le-serveur-lamp-les-d%C3%A9pendances-de-laravel)
+  - [Configurer apache 2 et le vhost](#configurer-apache-2-et-le-vhost)
+  - [Installer composer](#installer-composer)
+- [Mysql](#mysql)
+- [Redis](#redis)
+  - [Compilation et installation](#compilation-et-installation)
+  - [Enregistrer le service](#enregistrer-le-service)
+    - [Créer les utilisateur, groupes et répertoires pour Redis](#cr%C3%A9er-les-utilisateur-groupes-et-r%C3%A9pertoires-pour-redis)
+  - [Editer la configuration](#editer-la-configuration)
+  - [Démarrer et tester le service Redis](#d%C3%A9marrer-et-tester-le-service-redis)
+- [Node](#node)
+- [Télécharger les sources et les dépendances](#t%C3%A9l%C3%A9charger-les-sources-et-les-d%C3%A9pendances)
+  - [Configurer API](#configurer-api)
+- [Laravel echo server](#laravel-echo-server)
+  - [Installation](#installation)
+  - [Configuration](#configuration)
+  - [Inscrire laravel echo server dans supervisor](#inscrire-laravel-echo-server-dans-supervisor)
 
 ## LAMP, Laravel
 
@@ -307,4 +324,3 @@ Vérifier que laravel-echo tourne dans supervisor
 ```shell
 sudo supervisorctl status
 ```
-
