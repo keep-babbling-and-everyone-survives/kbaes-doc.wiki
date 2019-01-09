@@ -22,7 +22,8 @@ Requête:
 
 // Response
 {
-    "channel_id": ""
+    "channel_id": "",
+    "status": "{pending|running}"
 }
 ```
 
