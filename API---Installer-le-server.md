@@ -249,6 +249,8 @@ Laravel echo server est un paquet node, la suite de l'installation est rédigée
 
 ### Installation
 
+[installer nodejs](https://github.com/nodesource/distributions/blob/master/README.md)
+
 ```shell
 sudo npm i -g  laravel-echo-server
 ```
