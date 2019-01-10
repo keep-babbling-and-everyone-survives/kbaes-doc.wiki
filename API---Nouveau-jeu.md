@@ -88,10 +88,6 @@ FK|*id_game*
 ||solved
 ||correct
 
-
-
-
-
 ## Créer un jeu en DB avec un status pending
 
 - utiliser une board ID (Pas implémenté, utiliser 1 tout le temps)
@@ -100,4 +96,8 @@ FK|*id_game*
 
 ## Mettre à jour le jeu en DB
 
-- Vérifier qu'il y a suffisamment de `Rule_Sets` appartenant à la `Board` 
+- Vérifier qu'il y a suffisamment de `Rule_Sets` appartenant à la `Board` en fonction de l'option modules
+- Attach des `Rule_Sets` au `Game` aléatoirement
+  - Sélectionner les `Rule_sets` qui utilisent des modules reliés à la board du game.
+  - Initialiser les valeurs pivot à false (solved et correct)
+- transmettre le premier `games_rule_sets` à la board, attendre sa réponse.
