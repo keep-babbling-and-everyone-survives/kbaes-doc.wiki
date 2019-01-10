@@ -77,6 +77,7 @@ PK|**id**
 
 ||solution
 :---:|:---
+PK|**id**
 ||response
 
 ||games_rule_sets
