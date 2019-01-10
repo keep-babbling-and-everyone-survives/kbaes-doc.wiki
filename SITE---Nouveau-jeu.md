@@ -72,3 +72,8 @@ Echo.private(`game.${gameId}`)
 
 - gameId est donné par la réponse API
 - EventName fera partie des specs de l'API (transmises au fur et à mesure qu'on décidera)
+
+## Etape suivant
+
+Attendre un event GameCreatedSuccess.
+Quand l'event pop, passer sur une page de status.
