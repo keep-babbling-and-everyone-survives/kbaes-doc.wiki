@@ -26,7 +26,10 @@ HTTP :
 
 // Body
 {
-    "game_options": {},
+    "game_options": {
+        "time": %d, // time limit in seconds
+        "modules": %d // number of modules to play
+    },
 }
 
 // Response
@@ -51,8 +54,32 @@ PK|*id*
 ||status
 ||channelId
 
-## Routine création d'un jeu
+||rule_sets
+:---:|:---
+PK|*id*
+||combination
+
+||modules_rule_sets_solutions
+:---:|:---
+PK|*id*
+FK|id_module
+FK|id_rule_set
+FK|id_solution
+
+||games_rule_sets
+:---:|:---
+PK|*id*
+FK|id_rule_set
+FK|id_game
+||solved
+||correct
+
+## Créer un jeu en DB avec un status pending
 
 - utiliser une board ID (Pas implémenté, utiliser 1 tout le temps)
 - Si il y a déjà un jeu `pending` ou `running` avec cette board ID, renvoyer une 200 avec l'id du jeu
 - Si il n'y a pas de jeu `pending` ou `running` avec cette board ID, créer le jeu et renvoyer une 201 avec l'id du jeu
+
+## Mettre à jour le jeu en DB
+
+- Vérifier qu'il y a suffisamment de `Rule_Sets` appartenant à la `Board` 
