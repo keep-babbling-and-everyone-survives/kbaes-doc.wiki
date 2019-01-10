@@ -49,30 +49,47 @@ Data model:
 
 ||games
 :---:|:---
-PK|*id*
+PK|**id**
 ||name
 ||status
-||channelId
+FK|*id_board*
+FK|*id_user*
 
 ||rule_sets
 :---:|:---
-PK|*id*
+PK|**id**
 ||combination
 
 ||modules_rule_sets_solutions
 :---:|:---
-PK|*id*
-FK|id_module
-FK|id_rule_set
-FK|id_solution
+PK|**id**
+FK|*id_module*
+FK|*id_rule_set*
+FK|*id_solution*
+
+||modules
+:---:|:---
+PK|**id**
+||name
+||is_analog
+||range_min
+||range_max
+
+||solution
+:---:|:---
+||response
 
 ||games_rule_sets
 :---:|:---
-PK|*id*
-FK|id_rule_set
-FK|id_game
+PK|**id**
+FK|*id_rule_set*
+FK|*id_game*
 ||solved
 ||correct
+
+
+
+
 
 ## Créer un jeu en DB avec un status pending
 
