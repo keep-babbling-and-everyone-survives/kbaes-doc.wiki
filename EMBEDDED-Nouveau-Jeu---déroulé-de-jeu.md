@@ -1,4 +1,4 @@
-# Recevoir une demande de nouveau jeu depuis l'API
+# Recevoir une demande de nouveau jeu et dérouler le jeu en communication avec l'API
 
 ## Résumé dialogue
 
