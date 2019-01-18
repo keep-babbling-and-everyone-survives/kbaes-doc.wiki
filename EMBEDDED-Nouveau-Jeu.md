@@ -10,4 +10,4 @@ Un nouveau jeu a été demandé, avec telles options et tels rulesets||
 *__OK__* Je lance le jeu, commence avec ce ruleset||
 *__KO__* J'arrête tout, je passe le jeu en "aborted"||
 ||*__OK__* J'ai lancé le premier ruleset, et l'utilisateur a répondu *ça*, ce qui est {juste\|faux}
-*__OK__* J'ai bien enregistré cette réponse. L'utilisateur a {encore des\|plus de} vies||
+*__OK__* J'ai bien enregistré cette réponse. L'utilisateur a {gagné\|perdu\| continue}, s'il continue, c'est avec ce ruleset ||
