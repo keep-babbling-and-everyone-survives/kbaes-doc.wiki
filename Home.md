@@ -32,12 +32,11 @@ WebSite:
 
 - React Redux
 - Laravel echo ^1.5.2
-- Socket.io client ^2.2
 
 Objet:
 
 - Raspberry Pi 3B+
 - Raspbian 9
-- Python 3
+- Python 2.7
   - Tornado
-    - Tornadis
+  - Tornadis
